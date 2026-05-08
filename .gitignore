@@ -1,0 +1,5 @@
+sample_data/
+__pycache__/
+*.pth
+*.h5
+*.pt
